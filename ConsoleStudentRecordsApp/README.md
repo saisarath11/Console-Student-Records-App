@@ -142,7 +142,7 @@ Enter your choice (1-7): 6
 
 --- Class Summary ---
 Total Students : 4
-Class Average  : 90.00
+Class Average  : 88.19
 
 Top 3 Student(s) by Marks:
 ------------------------------------------------------------------
