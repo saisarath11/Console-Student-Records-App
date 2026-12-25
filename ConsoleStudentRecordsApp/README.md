@@ -179,4 +179,4 @@ Thank you for using Console Student Records App. Goodbye!
 
 ## Author
 
-Built as part of the **Edvyro Java Development Internship**.
+Built by Sarath G as part of the **Edvyro Java Development Internship**.
